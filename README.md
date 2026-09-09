@@ -4,6 +4,26 @@
 python main.py input.docx
 ```
 
+Чтобы запускать приложение командой `gostify` из любой папки, один раз
+установите проект в режиме разработки:
+
+```bash
+python -m pip install -e /home/timofey/gostify
+```
+
+После этого команда доступна в терминале независимо от текущей папки:
+
+```bash
+gostify /путь/к/input.docx
+gostify /путь/к/input.docx -c -t /путь/к/titul.docx
+```
+
+Если используется `uv`, вместо команды установки можно выполнить:
+
+```bash
+uv tool install --editable /home/timofey/gostify
+```
+
 Добавить оглавление и титульный лист из отдельного DOCX-файла:
 
 ```bash
